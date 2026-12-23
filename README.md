@@ -2,6 +2,8 @@
 
 > **架空ブランド注記**: 汐彩文庫は本デザイン研究のために作成した架空書店です。実在の店舗・商品ではありません。
 
+**Live**: https://design.seasidebookshop-shiosai.riumu.net/
+
 ## Overview
 
 **seaside bookshop design research series** の「湘南の朝の浜辺」ペルソナ作品。
