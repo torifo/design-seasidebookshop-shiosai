@@ -19,20 +19,21 @@
 | **Aesthetic** | 湘南の朝 × 波打ち際 × ZINE |
 | **Target Persona** | 散歩帰りに気軽に立ち寄る20〜40代 |
 | **Books** | 文庫、詩集、ZINE、写真集、散歩の本 |
-| **Color** | Foam `#e7faf4` + Sand `#fbf0dc` + Mint `#2f9c91` |
+| **Color** | Foam `#e7faf4` + Sand `#fbf0dc` + Mint `#2f9c91`（Mint は飾りだけ）。見出しは `#1b6d70`、写真の上の見出しは `#0f5359` |
 | **Display Font** | Kiwi Maru |
 | **Body Font** | Zen Kaku Gothic New |
 
 ## Design Approach
 
-- ヒーローは朝の海写真を背景に、軽く読めるコピーを重ねる
-- 固定ナビは丸いピル型で、海沿いの小さな看板のように扱う
-- ZINEカードは少し傾け、手作り冊子の軽さを出す
-- 店先情報は、購入導線ではなく散歩中に立ち寄れる気軽さを優先する
+- ヒーローは朝の海写真を背景に、見出しを空へ、店の説明を砂の上の札へ置く
+- 固定ナビは丸いピル型で、海沿いの小さな看板のように扱う。スマホのメニューは、看板の下へ波が寄せるように開く
+- ZINEカードは少し傾け、表紙に線画（貝・朝焼け・海を見る犬）を付けて、手作り冊子の軽さを出す
+- 店先情報は、購入導線ではなく散歩中に立ち寄れる気軽さを優先する。開店時間は、弧が満ちて引く「潮の輪」で見せる
+- 写真は 4 枚。朝の海から、砂浜で本を開く人、冷たい飲み物、海に向いたベンチへ進む
 
 ## Tech
 
-- Vanilla HTML / CSS — single file (`index.html`)
+- Vanilla HTML / CSS / JS — single file (`index.html`)
 - Google Fonts: Kiwi Maru, Zen Kaku Gothic New
 - ビルドツール不要
 
