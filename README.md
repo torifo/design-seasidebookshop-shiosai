@@ -60,3 +60,13 @@ ln -s "$(pwd)" ~/.codex/skills/design-seasidebookshop-shiosai
 ```
 
 Restart the agent; it is matched automatically by the skill's `description` (skill name: `design-seasidebookshop-shiosai`). / エージェント再起動後、`description` に基づき自動マッチします。
+
+## ライセンス
+
+© 2026 torifo. All rights reserved.
+
+無断での利用・改変・再配布はできません。
+
+同梱の `SKILL.md` を手元のエージェントに読ませて、デザインの参考にすることはできます。
+
+写真は Unsplash のもので、[Unsplash License](https://unsplash.com/license) に従います。
